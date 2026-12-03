@@ -245,9 +245,9 @@ caption: 微信扫一扫或搜一搜「工小湖」直接体验
 
 ### 2. 实机演示视频
 
-前往哔哩哔哩观看完整实机效果演示 [【工小湖】雨课堂神器，彻底让你的课堂起飞](https://www.bilibili.com/video/BV11WJe6WEhK/)：
+前往抖音观看完整实机效果演示 [雨课堂免扫码补交神器](https://www.douyin.com/video/7697576505632016506)：
 
-::video-embed{type="bilibili" id="BV11WJe6WEhK"}
+::video-embed{type="douyin" id="7697576505632016506"}
 ::
 
 ### 3. 加入 QQ 频道与社区交流
